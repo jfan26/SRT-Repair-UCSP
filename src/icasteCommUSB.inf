@@ -1,0 +1,118 @@
+; =============== icasteCommUSB inf for WinXP 1.0 
+ 
+[Version] 
+Signature = "$Windows NT$" 
+Class=icasteCommUSB
+ClassGuid={5A382F44-3B36-463e-9414-5400B25D92FD}
+Provider=%icaste% 
+CatalogFile=unknown.cat
+DriverVer= 4/19/2006
+
+; ================= Class section =====================
+
+[ClassInstall32]
+Addreg=icasteCommUSBClassReg     
+
+[icasteCommUSBClassReg]
+HKR,,,0,%ClassName%
+;HKR,,Icon,,-5
+
+
+[DestinationDirs] 
+icasteCommUSB.Files.x86_12 = 12 
+
+[SourceDisksNames.x86]
+1=%Desc_x860%
+
+[SourceDisksNames.ia64]
+
+
+[SourceDisksFiles.x86]
+icasteCommUSB.sys=1,.\, 
+
+[SourceDisksFiles.ia64]
+
+
+[Manufacturer] 
+%icaste%=icaste
+
+[icaste]
+;;============ Add Additional Hardware IDs Here ========================
+%icasteCommUSBDesc%=icasteCommUSB_Inst,USB\Vid_0547&Pid_1002,USB\VID_EB1A&PID_2820,USB\VID_EB1A&PID_2821&MI_00
+
+
+[icasteCommUSB_Inst.ntx86] 
+CopyFiles = icasteCommUSB.Files.x86_12 
+
+[icasteCommUSB_Inst.ntx86.Services] 
+AddService = icasteCommUSB1,0x00000002,icasteCommUSB_Service_Instx86
+
+[icasteCommUSB_Service_Instx86] 
+ServiceType = %SERVICE_KERNEL_DRIVER% 
+StartType = %SERVICE_DEMAND_START% 
+ErrorControl = %SERVICE_ERROR_IGNORE% 
+ServiceBinary = %12%\icasteCommUSB_XP_1_0.sys 
+
+
+[icasteCommUSB.Files.x86_12] 
+icasteCommUSB_XP_1_0.sys
+
+;[icasteCommUSB_EventLog_Inst] 
+;AddReg = icasteCommUSB_EventLog_Inst.AddReg 
+ 
+;[icasteCommUSB_EventLog_Inst.AddReg] 
+;HKR,,EventMessageFile,%REG_EXPAND_SZ%,"%%SystemRoot%%\System32\IoLogMsg.dll" 
+;HKR,,TypesSupported,%REG_DWORD%,7
+
+
+[Strings] 
+
+;  *******Localizable Strings******* 
+icaste= "icaste" 
+Desc_x860= "icaste USBdrivers" 
+ClassName="icasteCommUSB"
+
+;  *******Non Localizable Strings******* 
+
+SERVICE_BOOT_START = 0x0 
+SERVICE_SYSTEM_START = 0x1 
+SERVICE_AUTO_START = 0x2 
+SERVICE_DEMAND_START = 0x3 
+SERVICE_DISABLED = 0x4 
+
+SERVICE_KERNEL_DRIVER = 0x1 
+SERVICE_ERROR_IGNORE = 0x0 
+SERVICE_ERROR_NORMAL = 0x1 
+SERVICE_ERROR_SEVERE = 0x2 
+SERVICE_ERROR_CRITICAL = 0x3 
+
+REG_EXPAND_SZ = 0x00020000 
+REG_DWORD = 0x00010001 
+
+;;===== My Device Custom Name ====?
+icasteCommUSBDesc= "icasteCommUSBDev" 
+
+
+;
+;--- Device Coinstaller installation ------
+;
+
+
+[icasteCommUSB_Inst.ntx86.CoInstallers]
+AddReg=icasteCommUSB_Inst_CoInstaller_AddReg
+CopyFiles=icasteCommUSB_Inst_CoInstaller_CopyFiles
+
+[DestinationDirs]
+DefaultDestDir = 12
+icasteCommUSB_Inst_CoInstaller_CopyFiles = 11
+
+[icasteCommUSB_Inst_CoInstaller_AddReg]
+HKR,,CoInstallers32,0x00010000, "WdfCoInstaller01000.dll,WdfCoInstaller"
+
+[icasteCommUSB_Inst_CoInstaller_CopyFiles]
+WdfCoInstaller01000.dll
+
+[icasteCommUSB_Inst.ntx86.Wdf]
+KmdfService = icasteCommUSB_Inst, icasteCommUSB_Inst_wdfsect
+[icasteCommUSB_Inst_wdfsect]
+KmdfLibraryVersion = 1.0

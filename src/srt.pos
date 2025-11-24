@@ -1,0 +1,177 @@
+%!PS-Adobe-
+%%BoundingBox:  0 0 612 792
+%%EndProlog
+1 setlinewidth
+/Times-Roman findfont
+ 8 scalefont
+ setfont
+170.0 430.0 moveto
+(av.spectrum integ. 0.00 min) show
+370.0 430.0 moveto
+(2024:093:17:19:56) show
+newpath
+120.0 700.0 moveto 
+439.0 700.0 lineto
+ 0 0 0 sethsbcolor stroke
+newpath
+120.0 700.0 moveto 
+120.0 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+newpath
+120.0 481.0 moveto 
+439.0 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+newpath
+439.0 700.0 moveto 
+439.0 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+newpath
+439.0 540.0 moveto 
+121.0 540.0 lineto
+ 0 0 0 sethsbcolor stroke
+newpath
+408.0000000000291 490.0 moveto 
+408.0000000000291 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+388.0000000000291 465.0 moveto
+(1423.8) show
+245.0 450.0 moveto
+(frequency (MHz)) show
+newpath
+343.9999999999418 490.0 moveto 
+343.9999999999418 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+323.9999999999418 465.0 moveto
+(1423.9) show
+245.0 450.0 moveto
+(frequency (MHz)) show
+newpath
+280.0 490.0 moveto 
+280.0 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+260.0 465.0 moveto
+(1424.0) show
+245.0 450.0 moveto
+(frequency (MHz)) show
+newpath
+216.0000000000582 490.0 moveto 
+216.0000000000582 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+196.0000000000582 465.0 moveto
+(1424.1) show
+245.0 450.0 moveto
+(frequency (MHz)) show
+newpath
+151.9999999999709 490.0 moveto 
+151.9999999999709 481.0 lineto
+ 0 0 0 sethsbcolor stroke
+131.9999999999709 465.0 moveto
+(1424.2) show
+245.0 450.0 moveto
+(frequency (MHz)) show
+newpath
+184.62554721641936 535.0 moveto 
+184.62554721641936 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+174.62554721641936 510.0 moveto
+(-790) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+214.94876813769224 535.0 moveto 
+214.94876813769224 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+204.94876813769224 510.0 moveto
+(-780) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+245.27198905911064 535.0 moveto 
+245.27198905911064 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+235.27198905911064 510.0 moveto
+(-770) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+275.5952099803835 535.0 moveto 
+275.5952099803835 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+265.5952099803835 510.0 moveto
+(-760) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+305.9184309016564 535.0 moveto 
+305.9184309016564 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+295.9184309016564 510.0 moveto
+(-750) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+336.24165182292927 535.0 moveto 
+336.24165182292927 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+326.24165182292927 510.0 moveto
+(-740) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+366.56487274434767 535.0 moveto 
+366.56487274434767 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+356.56487274434767 510.0 moveto
+(-730) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+396.88809366562054 535.0 moveto 
+396.88809366562054 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+386.88809366562054 510.0 moveto
+(-720) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+427.2113145868934 535.0 moveto 
+427.2113145868934 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+417.2113145868934 510.0 moveto
+(-710) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+457.5345355081663 535.0 moveto 
+457.5345355081663 525.0 lineto
+ 0 0 0 sethsbcolor stroke
+447.5345355081663 510.0 moveto
+(-700) show
+255.0 495.0 moveto
+(VLSR (km/s)) show
+newpath
+120.0 540.0 moveto 
+130.0 540.0 lineto
+ 0 0 0 sethsbcolor stroke
+90.0 540.0 moveto
+( 0.00K) show
+newpath
+120.0 580.0 moveto 
+130.0 580.0 lineto
+ 0 0 0 sethsbcolor stroke
+90.0 580.0 moveto
+( 0.25K) show
+newpath
+120.0 620.0 moveto 
+130.0 620.0 lineto
+ 0 0 0 sethsbcolor stroke
+90.0 620.0 moveto
+( 0.50K) show
+newpath
+120.0 660.0 moveto 
+130.0 660.0 lineto
+ 0 0 0 sethsbcolor stroke
+90.0 660.0 moveto
+( 0.75K) show
+showpage
+%%Trailer
